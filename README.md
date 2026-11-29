@@ -2,7 +2,7 @@
 
 Addons for **World of Warcraft 1.12.1** (build 5875, Interface 11200). Every
 maintained addon needs [ClassicAPI](https://github.com/brues-code/ClassicAPI);
-a few also need SuperWoW or NamPower and say so in their README. Each public
+a few also need SuperWoW or [NamPower](https://github.com/brues-code/nampower) and say so in their README. Each public
 repository has a release zip to extract into `Interface/AddOns`.
 
 The addons are being rebuilt one by one: written new for ClassicAPI, waking
@@ -54,7 +54,7 @@ Private repositories are customized for one setup and are not meant for general 
 [VanillaForge](https://github.com/Fostercare5988/VanillaForge-Addon-Engineering)
 holds the engineering guidance, API references, tests and tools behind these
 addons. They are built and tested against the latest releases of ClassicAPI,
-SuperWoW, NamPower and UnitXP SP3, pinned in one place:
+SuperWoW, [NamPower](https://github.com/brues-code/nampower) and UnitXP SP3, pinned in one place:
 [UPSTREAM_VERSIONS.json](https://github.com/Fostercare5988/VanillaForge-Addon-Engineering/blob/main/UPSTREAM_VERSIONS.json).
 
 This repository is only the overview: each addon keeps its source, history and
