@@ -58,7 +58,7 @@ Private repositories are customized for one setup and are not meant for general 
 
 [VanillaForge](https://github.com/Fostercare5988/VanillaForge-Addon-Engineering)
 holds the engineering guidance, API references, tests and tools behind these
-addons. They are built and tested against the latest releases of ClassicAPI,
+addons. They are built and tested against the latest releases of [ClassicAPI](https://github.com/brues-code/ClassicAPI),
 [SuperWoW](https://github.com/balakethelock/SuperWoW),
 [NamPower](https://github.com/brues-code/nampower) and
 [UnitXP SP3](https://github.com/brues-code/UnitXP_SP3), pinned in one place:
