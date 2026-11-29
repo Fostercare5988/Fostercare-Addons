@@ -14,7 +14,7 @@ AddOn Options**. Sixteen are done; one still runs its older code.
 | Addon | What it does | Settings |
 | --- | --- | --- |
 | [**ActionBars**](https://github.com/Fostercare5988/ActionBars) | Modern action bars on the same slots and keys, up to 10 extra bars for spells, items, macros and equipment sets, and named profiles of every bar, with a minimap button to load, save and delete them. Replaces ActionBarProfiles. | `/ab` |
-| [**Auras**](https://github.com/Fostercare5988/Auras) | Watched auras, a light WeakAuras: your chosen buffs and your target's debuffs, each its own icon with the time left; Only mine; a buff's cooldown after it ends. | `/auras` |
+| [**Auras**](https://github.com/Fostercare5988/Auras) | Watched auras, a light WeakAuras: your chosen buffs and your target's debuffs and buffs, each its own icon with the time left; Only mine; a warning pulse and sound; a buff's cooldown after it ends. | `/auras` |
 | [**AutoArena**](https://github.com/Fostercare5988/AutoArena) | The other team in an arena, found before the gates open: class-coloured health, casts, PvP trinket and racial cooldowns, and who targets whom. Split out of AutoBG. | `/aa` |
 | [**AutoBG**](https://github.com/Fostercare5988/AutoBG) | Battleground queues and re-queues, objective timers, the Arathi Basin estimate, Warsong flag carriers, enemy frames, flag and stealth warnings, and an open-world enemy list. | `/abg` |
 | [**AutoLazy**](https://github.com/Fostercare5988/AutoLazy) | Auto-rolls farm items, accepts bind-on-pickup, hides roll spam, Shift turns in quests, and gathers the minimap buttons into one tray. | `/al` |
