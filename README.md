@@ -10,14 +10,15 @@ Each public repository has a release zip to extract into `Interface/AddOns`.
 I also run the game with [DXVK](https://github.com/doitsujin/dxvk), which draws
 its graphics through Vulkan. No addon here needs it.
 
-The addons are being rebuilt one by one: written new for ClassicAPI, waking
-only when something changes, with their settings on a page in **Game Menu >
-AddOn Options**. Sixteen are done; one still runs its older code.
+Every maintained addon has been rebuilt: written new for ClassicAPI, waking
+only when something changes, with its settings on a page in **Game Menu >
+AddOn Options**.
 
 ## Rebuilt for ClassicAPI
 
 | Addon | What it does | Settings |
 | --- | --- | --- |
+| [**!ErrorLog**](https://github.com/Fostercare5988/ErrorLog) | Saves every Lua error without pop-ups and finds what makes the game stutter, with each addon's cost; a minimap button for the errors and the report. | `/err`, `/lag` |
 | [**ActionBars**](https://github.com/Fostercare5988/ActionBars) | Modern action bars on the same slots and keys, up to 10 extra bars for spells, items, macros and equipment sets, and named profiles of every bar, with a minimap button to load, save and delete them. Replaces ActionBarProfiles. | `/ab` |
 | [**Auras**](https://github.com/Fostercare5988/Auras) | Watched auras, a light WeakAuras: your chosen buffs and your target's debuffs and buffs, each its own icon with the time left; Only mine; a warning pulse and sound; a buff's cooldown after it ends; a minimap button for the list and placing. | `/auras` |
 | [**AutoArena**](https://github.com/Fostercare5988/AutoArena) | The other team in an arena, found before the gates open: class-coloured health, casts, PvP trinket and racial cooldowns, and who targets whom; a minimap button for the frame, preview and alerts. Split out of AutoBG. | `/aa` |
@@ -34,14 +35,6 @@ AddOn Options**. Sixteen are done; one still runs its older code.
 | [**ThreatMeter**](https://github.com/Fostercare5988/ThreatMeter) | Everyone's threat on your target in a group fight, how much more pulls aggro, and a warning before you do; a minimap button turns it on and off. | `/tm` |
 | [**Tweaks**](https://github.com/Fostercare5988/Tweaks) | Item tooltips (sell prices, compare, quality borders), Sell Junk, chat, the minimap, the world map and Auto Stance, with a minimap button for the everyday switches. | `/ft` |
 | [**UnitFrames**](https://github.com/Fostercare5988/UnitFrames) | Blizzard's player, target and pet frames: class colours, exact numbers, cast bars, energy ticks, auras under the frames, the top-right buffs and weapon enchants; a minimap button for the everyday switches. | `/ffr` |
-
-## Waiting for their rebuild
-
-They work and need ClassicAPI, but still run their older code.
-
-| Addon | What it does |
-| --- | --- |
-| [**!ErrorLog**](https://github.com/Fostercare5988/ErrorLog) | Catches every Lua error in a copyable window and finds what makes the game stutter or freeze (`/err`, `/lag`, `/trace`); a minimap button counts new errors. |
 
 ## Ignored for now
 
