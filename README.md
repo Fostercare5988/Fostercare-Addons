@@ -10,20 +10,18 @@ Each public repository has a release zip to extract into `Interface/AddOns`.
 I also run the game with [DXVK](https://github.com/doitsujin/dxvk), which draws
 its graphics through Vulkan. No addon here needs it.
 
-Every maintained addon has been rebuilt: written new for ClassicAPI, waking
-only when something changes, with its settings on a page in **Game Menu >
-AddOn Options**.
+They are written for ClassicAPI, do work only when something changes, and keep
+their settings in **Game Menu > AddOn Options**.
 
-## Rebuilt for ClassicAPI
+## Addons
 
 | Addon | What it does | Settings |
 | --- | --- | --- |
 | [**!ErrorLog**](https://github.com/Fostercare5988/ErrorLog) | Saves every Lua error without pop-ups and finds what makes the game stutter, with each addon's cost; a minimap button for the errors and the report. | `/err`, `/lag` |
 | [**ActionBars**](https://github.com/Fostercare5988/ActionBars) | Modern action bars on the same slots and keys, up to 10 extra bars for spells, items, macros and equipment sets, and named profiles of every bar, with a minimap button to load, save and delete them. Replaces ActionBarProfiles. | `/ab` |
 | [**Auras**](https://github.com/Fostercare5988/Auras) | Watched auras, a light WeakAuras: your chosen buffs and your target's debuffs and buffs, each its own icon with the time left; Only mine; a warning pulse and sound; a buff's cooldown after it ends; a minimap button for the list and placing. | `/auras` |
-| [**AutoArena**](https://github.com/Fostercare5988/AutoArena) | The other team in an arena, found before the gates open: class-coloured health, casts, crowd control and diminishing returns, enemy cooldowns, a stealth warning, and who targets whom; target and focus keys; a minimap button for the frame, preview and alerts. Split out of AutoBG. | `/aa` |
-| [**AutoBG**](https://github.com/Fostercare5988/AutoBG) | Battleground queues and re-queues, objective timers, the Arathi Basin estimate, Warsong flag carriers, enemy frames, flag and stealth warnings, an open-world enemy list, and a minimap button with a queue menu. | `/abg` |
 | [**AutoLazy**](https://github.com/Fostercare5988/AutoLazy) | Auto-rolls farm items, accepts bind-on-pickup, hides roll spam, Shift turns in quests, and gathers the minimap buttons into one tray. | `/al` |
+| [**AutoPVP**](https://github.com/Fostercare5988/AutoPVP) | Battlegrounds, arenas and open-world PvP in one addon, with its own settings for each place: queues, objective timers, the enemy team with casts and cooldowns, flag carriers, stealth warnings and a minimap button with a queue menu. Replaces AutoBG and AutoArena. | `/autopvp` |
 | [**Bags**](https://github.com/Fostercare5988/Bags) | One window for your bags and one for the bank: search, sort, free space, quality borders, new-item glow, poison badges on weapons and your other characters' bags; columns and size to choose; a minimap button that opens your bags and counts free slots. Replaces Bagnon. | `/bags` |
 | [**BattleText**](https://github.com/Fostercare5988/BattleText) | Your fight as text that scrolls up beside your character: hits on you, your hits, notices and short alerts, with size, font, speed and every kind of line to choose, cooldown-ready notices and a minimap button. | `/bt` |
 | [**Brainwasher**](https://github.com/Fostercare5988/Brainwasher) | Named talent specs at the Goblin Brainwashing Device, with an ActionBars profile per spec. | nothing to set |
