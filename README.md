@@ -7,11 +7,21 @@ a few also need [SuperWoW](https://github.com/balakethelock/SuperWoW),
 [UnitXP SP3](https://github.com/brues-code/UnitXP_SP3) and say so in their README.
 Each public repository has a release zip to extract into `Interface/AddOns`.
 
-I also run the game with [DXVK](https://github.com/doitsujin/dxvk), which draws
-its graphics through Vulkan. No addon here needs it.
+I start the game with my own version of
+[VanillaFixes](#vanillafixes), and run it with
+[DXVK](https://github.com/doitsujin/dxvk), which draws its graphics through
+Vulkan. No addon here needs DXVK.
 
 They are written for ClassicAPI, do work only when something changes, and keep
 their settings in **Game Menu > AddOn Options**.
+
+## VanillaFixes
+
+[**VanillaFixes**](https://github.com/Fostercare5988/VanillaFixes) is a launcher, not an
+addon: start the game with it instead of `WoW.exe`. It makes the game run smoothly
+on Windows 11 and loads the DLLs these addons need, listed in `dlls.txt`. It is a new
+version of [hannesmann's VanillaFixes](https://github.com/hannesmann/vanillafixes).
+[Download](https://github.com/Fostercare5988/VanillaFixes/releases/latest/download/VanillaFixes.zip)
 
 ## Addons
 
