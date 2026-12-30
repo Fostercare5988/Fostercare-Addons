@@ -46,27 +46,18 @@ version of [hannesmann's VanillaFixes](https://github.com/hannesmann/vanillafixe
 | [**Tweaks**](https://github.com/Fostercare5988/Tweaks) | Item tooltips (sell prices, compare, quality borders), Sell Junk, chat, the minimap, the world map and Auto Stance, with a minimap button for the everyday switches. | `/ft` |
 | [**UnitFrames**](https://github.com/Fostercare5988/UnitFrames) | Blizzard's player, target and pet frames: class colours, exact numbers, cast bars, energy ticks, auras under the frames, the top-right buffs and weapon enchants; a minimap button for the everyday switches. | `/ffr` |
 
-## Ignored for now
-
-Installed and in use, but not worked on.
-
-| Addon | What it does |
-| --- | --- |
-| [**SuperAPI**](https://github.com/Fostercare5988/SuperAPI) (private) | Companion addon for the SuperWoW extension. |
-| [**UnitXP_SP3_Addon**](https://github.com/Fostercare5988/UnitXP_SP3_Addon) (private) | Settings menu for the UnitXP SP3 extension. |
-
-Private repositories are customized for one setup and are not meant for general use.
-
 ## Maintained by others
 
 Installed and in use. Their makers keep them up to date, so I don't change them.
 
 | Addon | What it does | Get it |
 | --- | --- | --- |
+| [**AtlasLoot**](https://github.com/Otari98/AtlasLoot) by Otari | Shows the loot of dungeon and raid bosses and other sources. Rename the extracted folder to `AtlasLoot`. | [Download](https://github.com/Otari98/AtlasLoot/archive/refs/heads/main.zip) |
 | [**aux**](https://git.duciel.dev/duciel/aux-addon-ClassicAPI) by duciel | Auction house: searches every page at once, saved searches, posting with stacks and prices worked out for you, your auctions and bids, and price history in tooltips. Rename the extracted folder to `aux-addon`. | [Download](https://git.duciel.dev/duciel/aux-addon-ClassicAPI/archive/master.zip) |
-| [**BigWigs**](https://github.com/pepopo978/BigWigs) by pepopo978 | Boss mod for dungeons and raids: warnings and timer bars for what a boss does next. Rename the extracted folder to `BigWigs`. | [Download](https://github.com/pepopo978/BigWigs/archive/refs/heads/master.zip) |
+| [**BigWigs**](https://git.duciel.dev/duciel/Bigwigs) by duciel | Boss mod for dungeons and raids on OctoWoW: warnings and timer bars for what a boss does next. Rename the extracted folder to `BigWigs`, run `tools\link-lod-addons.bat` in it once and restart the game. | [Download](https://git.duciel.dev/duciel/Bigwigs/archive/main.zip) |
 | [**pfQuest-Octo**](https://octowow.st/git/OEVG/pfQuest-Octo) by OEVG | Quest helper for OctoWoW: quest givers, objectives and turn-ins on the map and minimap, an arrow to your next objective, a quest tracker and a searchable database. One addon in two folders, `pfQuest` and `pfQuest-turtle`. | [Download](https://octowow.st/git/OEVG/pfQuest-Octo/archive/main.zip) |
 | [**shootyepgp**](https://github.com/bdot89/shootyepgp) by bdot89 | EPGP loot system for guilds: standings, bids, loot and point history, raids, standby and officer tools in one window. Rename the extracted folder to `shootyepgp`. | [Download](https://github.com/bdot89/shootyepgp/archive/refs/heads/main.zip) |
+| [**SuperAPI**](https://github.com/balakethelock/SuperAPI) by balakethelock | Companion addon for SuperWoW: a minimap button for its settings, such as autoloot, field of view and sound. Rename the extracted folder to `SuperAPI`. | [Download](https://github.com/balakethelock/SuperAPI/archive/refs/heads/master.zip) |
 
 ## Engineering
 
