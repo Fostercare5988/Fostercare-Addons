@@ -56,6 +56,14 @@ Installed and in use, but not worked on.
 
 Private repositories are customized for one setup and are not meant for general use.
 
+## Maintained by others
+
+Installed and in use. Their makers keep them up to date, so I don't change them.
+
+| Addon | What it does | Get it |
+| --- | --- | --- |
+| [**pfQuest-Octo**](https://octowow.st/git/OEVG/pfQuest-Octo) by OEVG | Quest helper for OctoWoW: quest givers, objectives and turn-ins on the map and minimap, an arrow to your next objective, a quest tracker and a searchable database. One addon in two folders, `pfQuest` and `pfQuest-turtle`. | [Download](https://octowow.st/git/OEVG/pfQuest-Octo/archive/main.zip) |
+
 ## Engineering
 
 [VanillaForge](https://github.com/Fostercare5988/VanillaForge-Addon-Engineering)
