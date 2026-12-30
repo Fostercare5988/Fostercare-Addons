@@ -63,6 +63,7 @@ Installed and in use. Their makers keep them up to date, so I don't change them.
 
 | Addon | What it does | Get it |
 | --- | --- | --- |
+| [**aux**](https://git.duciel.dev/duciel/aux-addon-ClassicAPI) by duciel | Auction house: searches every page at once, saved searches, posting with stacks and prices worked out for you, your auctions and bids, and price history in tooltips. Rename the extracted folder to `aux-addon`. | [Download](https://git.duciel.dev/duciel/aux-addon-ClassicAPI/archive/master.zip) |
 | [**BigWigs**](https://github.com/Otari98/BigWigs) by Otari | Boss mod for dungeons and raids: warnings and timer bars for what a boss does next. Rename the extracted folder to `BigWigs`. | [Download](https://github.com/Otari98/BigWigs/archive/refs/heads/master.zip) |
 | [**pfQuest-Octo**](https://octowow.st/git/OEVG/pfQuest-Octo) by OEVG | Quest helper for OctoWoW: quest givers, objectives and turn-ins on the map and minimap, an arrow to your next objective, a quest tracker and a searchable database. One addon in two folders, `pfQuest` and `pfQuest-turtle`. | [Download](https://octowow.st/git/OEVG/pfQuest-Octo/archive/main.zip) |
 
