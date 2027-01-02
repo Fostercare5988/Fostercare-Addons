@@ -10,7 +10,8 @@ Each public repository has a release zip to extract into `Interface/AddOns`.
 I start the game with my own version of
 [VanillaFixes](#vanillafixes), and run it with
 [DXVK](https://github.com/doitsujin/dxvk), which draws its graphics through
-Vulkan. No addon here needs DXVK.
+Vulkan. No addon here needs DXVK. [WoW DLL updates](#wow-dll-updates) keeps all of
+these DLLs up to date.
 
 They are written for ClassicAPI, do work only when something changes, and keep
 their settings in **Game Menu > AddOn Options**.
@@ -22,6 +23,14 @@ addon: start the game with it instead of `WoW.exe`. It makes the game run smooth
 on Windows 11 and loads the DLLs these addons need, listed in `dlls.txt`. It is a new
 version of [hannesmann's VanillaFixes](https://github.com/hannesmann/vanillafixes).
 [Download](https://github.com/Fostercare5988/VanillaFixes/releases/latest/download/VanillaFixes.zip)
+
+## WoW DLL updates
+
+[**WoW DLL updates**](https://github.com/Fostercare5988/WoW-DLL-Updates) is a small
+Windows program, not an addon: it keeps the DLLs in `dlls.txt` at their makers' latest
+releases. It looks every hour, installs what is new when you close the game, and can
+bring back the version before. It needs [Python](https://www.python.org/downloads/).
+[Download](https://github.com/Fostercare5988/WoW-DLL-Updates/releases/latest/download/WoW-DLL-Updates.zip)
 
 ## Addons
 
